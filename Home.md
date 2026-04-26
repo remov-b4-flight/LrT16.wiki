@@ -1,4 +1,4 @@
-****Welcome to the LrT16 wiki!  
+**Welcome to the LrT16 wiki!**  
 LrT16 is almost same as [LrTMAX](https://github.com/remov-b4-flight/LrTMAX).
 # Major differncees is ...
 ## 8 to 16 encoders
